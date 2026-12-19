@@ -1,6 +1,6 @@
 import Target
 
-theorem wishpool_solution : ¬ wishpool_target_prop := by
+theorem wishpool_disproof : ¬ wishpool_target_prop := by
   intro h
   rcases h with ⟨_, _, w, _, _, _, _, hq0, hq1, _, _⟩
   have h1 := hq1 1
